@@ -1,0 +1,5 @@
+=== Detection Summary ===
+Total detections found: 3
+Confidence scores: 0.600 - 0.915
+Detected classes: Car
+Processing complete!
